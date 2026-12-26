@@ -3,14 +3,6 @@ languageCode = 'en-us'
 title = "CC's blog"
 theme = 'chalk'
 
-[params.chalk]
-  # chalk theme parameters
-  about_enabled = true # Change to true if you wish to show an icon in the navigation that redirects to the about page
-  scrollappear_enabled = true
-  theme_toggle = true
-  rss_enabled = true
-  local_fonts = false
-
 [markup]
   [markup.goldmark]
     [markup.goldmark.renderer]
@@ -24,6 +16,13 @@ theme = 'chalk'
   images = ['images/buffaloes.png']
   title = "CC's blog"
   author = "CC Liang"
+  [chalk]
+    # chalk theme parameters
+    about_enabled = true # Change to true if you wish to show an icon in the navigation that redirects to the about page
+    scrollappear_enabled = true
+    theme_toggle = true
+    rss_enabled = true
+    local_fonts = false
 
 defaultContentLanguage = 'en'
 defaultContentLanguageInSubdir = false  # Keep English at root
