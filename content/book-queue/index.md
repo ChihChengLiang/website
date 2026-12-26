@@ -60,6 +60,39 @@ books:
     links:
       - { name: "Publisher", url: "https://press.princeton.edu/books/hardcover/9780691096476/organizational-economics" }
     remark: ""
+  - title: "The Proof in the Code"
+    subtitle: "How a Truth Machine Is Transforming Math and AI"
+    authors: ["Kevin Hartnett"]
+    cover: proof-in-the-code.jpg
+    released: "June 9, 2026"
+    isbn: "9780374620059"
+    description: "The story of Lean, the proof assistant developed at Microsoft, and the grassroots effort to turn it into a tool that can verify mathematical assertions, with what that means for math, computers and AI."
+    links:
+      - { name: "Publisher", url: "https://www.quantabooks.org/books/the-proof-in-the-code/" }
+    remark: ""
+
+  - title: "What Happened to Liberal Democracy?"
+    subtitle: "Remaking a Politics of Shared Prosperity"
+    authors: ["Daron Acemoglu"]
+    cover: liberal-democracy.jpg
+    released: "August 11, 2026"
+    isbn: "9798217182169"
+    description: "An inquiry into the rise and fall of liberal democracy. Acemoglu argues it flourished when it delivered shared prosperity, democratic governance and free pursuit of knowledge, and proposes a working-class liberalism as the way forward."
+    links:
+      - { name: "Publisher", url: "https://www.penguinrandomhouse.com/books/815318/what-happened-to-liberal-democracy-by-daron-acemoglu/" }
+      - { name: "Amazon", url: "https://www.amazon.com/dp/B0G1Y5T2YS" }
+    remark: ""
+
+  - title: "Messy Jobs"
+    subtitle: "The Work that AI Cannot Reach"
+    authors: ["Luis Garicano", "Jin Li", "Yanhui Wu"]
+    cover: messy-jobs.jpg
+    released: "June 22, 2026"
+    isbn: "9798995221906"
+    description: "An economic look at which jobs survive AI. Clean, single-task work is easy to replace; messy bundles of tasks are much harder. Also covers how organizations need to redesign jobs, hiring and training around that."
+    links:
+      - { name: "Book site", url: "https://messyjobs.ai/" }
+    remark: ""
 ---
 
 Books I'm hyped about, but don't necessarily have the capacity to read yet.
