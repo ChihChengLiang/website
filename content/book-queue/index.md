@@ -28,16 +28,6 @@ books:
       - { name: "Free PDF", url: "https://miguelhernan.org/s/hernanrobins_WhatIf_19aug26.pdf" }
     remark: ""
 
-  - title: "A Graduate Course in Applied Cryptography"
-    authors: ["Dan Boneh", "Victor Shoup"]
-    cover: crypto.jpg
-    released: "Version 0.6, January 2023 (free draft)"
-    description: "A long, self-contained graduate text on modern cryptography in three parts: symmetric encryption, public-key encryption and signatures, and cryptographic protocols, with an emphasis on precise security definitions and proofs."
-    links:
-      - { name: "Book site", url: "https://toc.cryptobook.us/" }
-      - { name: "Free PDF", url: "https://toc.cryptobook.us/book.pdf" }
-    remark: ""
-
   - title: "The Hitchhiker's Guide to Logical Verification"
     authors: ["Anne Baanen", "Alexander Bentkamp", "Jasmin Blanchette", "Xavier Généreux", "Johannes Hölzl", "Jannis Limperg"]
     cover: logic.jpg
