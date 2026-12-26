@@ -16,7 +16,7 @@ books:
     links:
       - { name: "Publisher", url: "https://www.penguinrandomhouse.com/books/815318/what-happened-to-liberal-democracy-by-daron-acemoglu/" }
       - { name: "Amazon", url: "https://www.amazon.com/dp/B0G1Y5T2YS" }
-    remark: "Why this book? It seems ideologies are what holds people together. I feel people are divided today. I'm interested how best thinkers think about this issue."
+    remark: "Why this book? It seems ideologies are what hold people together. I feel people are divided today. I'm interested in how the best thinkers think about this issue."
   - title: "Messy Jobs"
     subtitle: "The Work that AI Cannot Reach"
     authors: ["Luis Garicano", "Jin Li", "Yanhui Wu"]
@@ -26,7 +26,7 @@ books:
     description: "An economic look at which jobs survive AI. Clean, single-task work is easy to replace; messy bundles of tasks are much harder. Also covers how organizations need to redesign jobs, hiring and training around that."
     links:
       - { name: "Book site", url: "https://messyjobs.ai/" }
-    remark: "Why this book? I'm interested in how 'labor works', both in the sense of 'how labor market functions' and 'how people keep themselves busy', in the post AI world"
+    remark: "Why this book? I'm interested in how 'labor works' in the post-AI world, both in the sense of 'how the labor market functions' and 'how people keep themselves busy'."
 
   - title: "The Proof in the Code"
     subtitle: "How a Truth Machine Is Transforming Math and AI"
@@ -37,7 +37,7 @@ books:
     description: "The story of Lean, the proof assistant developed at Microsoft, and the grassroots effort to turn it into a tool that can verify mathematical assertions, with what that means for math, computers and AI."
     links:
       - { name: "Publisher", url: "https://www.quantabooks.org/books/the-proof-in-the-code/" }
-    remark: "Why this book? We've seen Lean language taking over math. I'm interested in the story behind their builders."
+    remark: "Why this book? We've seen the Lean language taking over math. I'm interested in the story behind its builders."
   - title: "Macro"
     subtitle: "The Economic Models That Shape Our World"
     authors: ["Greg Kaplan"]
@@ -48,7 +48,7 @@ books:
     links:
       - { name: "Publisher", url: "https://wwnorton.com/books/9780393541670" }
       - { name: "Amazon", url: "https://www.amazon.com/dp/0393541673" }
-    remark: "Why this book? I'd like a good opinioned overview of current mainstream macro."
+    remark: "Why this book? I'd like a good, opinionated overview of current mainstream macro."
 
   - title: "Causal Inference: What If"
     authors: ["Miguel A. Hernán", "James M. Robins"]
@@ -58,7 +58,7 @@ books:
     links:
       - { name: "Book site", url: "https://miguelhernan.org/whatifbook" }
       - { name: "Free PDF", url: "https://miguelhernan.org/s/hernanrobins_WhatIf_19aug26.pdf" }
-    remark: "Why this book? I think it is cool. I'm just not sure if I'll ever benefit from these knowledge"
+    remark: "Why this book? I think it is cool. I'm just not sure if I'll ever benefit from this knowledge."
 
   - title: "The Hitchhiker's Guide to Logical Verification"
     authors: ["Anne Baanen", "Alexander Bentkamp", "Jasmin Blanchette", "Xavier Généreux", "Johannes Hölzl", "Jannis Limperg"]
@@ -68,7 +68,7 @@ books:
     links:
       - { name: "Free PDF", url: "https://browncs1715.github.io/static/files/hitchhikersguide.pdf" }
       - { name: "Lean files", url: "https://github.com/lean-forward/logical_verification_2025" }
-    remark: "Why this book? I'd like a solid foundation in Lean"
+    remark: "Why this book? I'd like a solid foundation in Lean."
 
   - title: "Networks, Crowds, and Markets"
     subtitle: "Reasoning About a Highly Connected World"
@@ -80,7 +80,7 @@ books:
     links:
       - { name: "Book site", url: "https://www.cs.cornell.edu/home/kleinber/networks-book/" }
       - { name: "Free PDF (draft)", url: "https://www.cs.cornell.edu/home/kleinber/networks-book/networks-book.pdf" }
-    remark: "Why this book? Networks seem important on human coordination."
+    remark: "Why this book? Networks seem important for human coordination."
 
   - title: "Organizational Economics"
     subtitle: "Foundations and Applications"
@@ -91,7 +91,7 @@ books:
     description: "A textbook on how organizations manage difficult transactions, covering theories of incentives, control, influence and relationships, applied to personnel economics, authority, organizational structure and firm boundaries."
     links:
       - { name: "Publisher", url: "https://press.princeton.edu/books/hardcover/9780691096476/organizational-economics" }
-    remark: "Why this book? Should I join a company? Or should I work alone? Does it matter what my label is or where my butt sits? My mindset is still left in the Coasian world. Need an update."
+    remark: "Why this book? Should I join a company? Or should I work alone? Does it matter what my label is or where my butt sits? My mindset is still stuck in the Coasian world. I need an update."
 ---
 
 Books I'm hyped about, but don't necessarily have the capacity to read yet.
