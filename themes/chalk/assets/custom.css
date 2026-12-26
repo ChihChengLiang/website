@@ -17,3 +17,39 @@ figure {
   font-size: 0.8rem;
   margin-top: -25px;
 }
+
+.book {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+  padding: 2em 0;
+  border-top: 1px solid rgba(128, 128, 128, 0.25);
+}
+.article-content .book-cover {
+  width: 130px;
+  height: auto;
+  flex-shrink: 0;
+  margin: 0.4em 0 0;
+  border: 1px solid rgba(128, 128, 128, 0.25);
+}
+.article-content .book-info h3 {
+  margin: 0;
+}
+.article-content .book-info p {
+  margin: 0 0 0.6em;
+}
+.book-subtitle {
+  font-style: italic;
+}
+.book-meta {
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+.book-links a {
+  margin-right: 1.2em;
+}
+@media (max-width: 480px) {
+  .book {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,33 @@
+{{ define "main" }}
+<article class="article {{ with site.Params.chalk.scrollappear_enabled }}scrollappear{{ end }}">
+  <header class="article-header">
+    <h1>{{ .Title }}</h1>
+  </header>
+
+  <div class="article-content">
+    {{ .Content }}
+
+    {{ range .Params.books }}
+    <section class="book">
+      {{ with $.Resources.GetMatch .cover }}
+        <img class="book-cover" src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="" loading="lazy" />
+      {{ end }}
+      <div class="book-info">
+        <h3>{{ .title }}</h3>
+        {{ with .subtitle }}<p class="book-subtitle">{{ . }}</p>{{ end }}
+        <p>{{ delimit .authors ", " }}</p>
+        <p class="book-meta">
+          {{ with .released }}Released: {{ . }}<br />{{ end }}
+          {{ with .isbn }}ISBN: {{ . }}{{ end }}
+        </p>
+        <p>{{ .description }}</p>
+        {{ with .remark }}<div class="think">{{ . | $.RenderString }}</div>{{ end }}
+        <p class="book-links">
+          {{ range .links }}<a href="{{ .url }}" target="_blank" rel="noreferrer noopener">{{ .name }}</a>{{ end }}
+        </p>
+      </div>
+    </section>
+    {{ end }}
+  </div>
+</article>
+{{ end }}

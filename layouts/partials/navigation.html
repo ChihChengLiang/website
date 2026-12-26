@@ -8,6 +8,11 @@
       </a>
     </li>
     {{ end  }}
+    <li>
+      <a href="{{ `book-queue/` | relURL }}" title="Book Queue">
+        {{ partial "svg-icon.html" (dict "context" . "icon" "books") }}
+      </a>
+    </li>
     {{ range $key, $value := $.Site.Data.social.sites }}
       {{ with index $.Site.Params.social $key }}
         <li>
